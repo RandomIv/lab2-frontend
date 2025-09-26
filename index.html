@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Лабораторна робота №2 - Варіант 9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+            box-sizing:border-box;
+        }
+
+        h1, h2 {
+            color: #333;
+            text-align: center;
+        }
+
+        table{
+            table-layout: fixed;
+            border-collapse: collapse;
+            margin: 20px auto;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width : 100%;
+        }
+
+        table td {
+            border: 2px solid #333;
+            padding: 15px 25px;
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .row1 {
+            background-color: #098f8f;
+            color: #ffffff;
+        }
+
+        .row2 {
+            background-color: #f5f509;
+            color: #000000;
+        }
+
+
+        .row1:hover {
+            background-color: #f5f509;
+            color: #000000;
+        }
+        .row2:hover {
+            background-color: #098f8f;
+            color: #ffffff;
+        }
+
+        .task-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: white;
+        }
+
+        .info {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Лабораторна робота №2</h1>
+<p class="info"><strong>Тема:</strong> Таблиці в HTML-5. Створення зображень засобами трансформацій в CSS-3</p>
+
+<div >
+    <h2>Завдання 1 - Таблиця варіант 9</h2>
+    <table>
+        <tr class="row1">
+            <td colspan="4" rowspan="2">Іванишин Олександр</td>
+            <td colspan="4" >Олександрович</td>
+        </tr>
+        <tr class="row2">
+            <td colspan="2" rowspan="2" >ІМ-32</td>
+            <td rowspan="3" >ЛР-2</td>
+            <td rowspan="3">Варіант 9 </td>
+        </tr>
+        <tr>
+            <td colspan="2" ></td>
+            <td colspan="2" ></td>
+        </tr>
+        <tr>
+            <td colspan="2"></td>
+            <td colspan="2" ></td>
+            <td colspan="2" ></td>
+        </tr>
+
+    </table>
+    <p><em>Наведіть курсор на перші два рядки, щоб побачити зміну кольорів</em></p>
+</div>
+
+<div class="task-section">
+    <h2>Завдання 2 - Червоне коло</h2>
+    <div class="container">
+        <div class="method-container">
+            <h3>Метод 1: Position</h3>
+            <div class="circle-position-container">
+                <div class="circle-position"></div>
+            </div>
+        </div>
+
+        <div class="method-container">
+            <h3>Метод 2: Transform</h3>
+            <div class="circle-transform-container">
+                <div class="circle-transform"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="info">
+    <h3>Використані кольори:</h3>
+    <p><strong>Перший рядок:</strong> #098f8f (nn=09) з білим текстом для контрасту</p>
+    <p><strong>Другий рядок:</strong> #f5f509 (nn=09) з чорним текстом для контрасту</p>
+    <p><strong>Червоне коло:</strong> #ff0000 (Red)</p>
+</div>
+</body>
+</html>
